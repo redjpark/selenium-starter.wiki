@@ -7,6 +7,41 @@ Welcome to the selenium-starter wiki!
 
 ## Add the first WebDriver test case to the project
 
+package trywebdriver;
+
+import junit.framework.Assert;
+
+import org.junit.Test;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.firefox.FirefoxDriver;
+
+public class WebDriverTest {
+	
+	@Test
+	public void testWebDriver() {
+		WebDriver driver = new FirefoxDriver();
+		driver.get("http://www.mills.edu");
+		
+		String expected = "Liberal Arts College";
+		String title = driver.getTitle();
+		Assert.assertTrue(title.startsWith(expected));
+				
+		pause(10000);
+		
+	}
+	
+	public void pause(long millis) {
+		try {
+			new Thread().sleep(millis);
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}
+
+
 ## Now run it from your terminal
 
 % mvn test 
