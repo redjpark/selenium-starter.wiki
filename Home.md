@@ -114,9 +114,30 @@ Add a new test file: tutorial.webdriver.WebDriverTest.java
 # Finally, Add a code to assert that a text is present located through a CSS selector.
 
 ## Add a helper method to assert the presence of a text through CSS selector
+
 	public void assertTextPresent(String css, String expectedText) {
 		WebElement we = driver.findElement(By.cssSelector(css));
 		String actualText = we.getText();
 		Assert.assertTrue(actualText.contains(expectedText));
 	}
 
+## Now invoke the method from the test case
+
+	@Test
+	public void testWebDriver() {
+		driver.get("http://www.mills.edu");
+		
+		String expected = "Liberal Arts College";
+		String title = driver.getTitle();
+		Assert.assertTrue(title.startsWith(expected));
+		
+		assertTextPresent("div#footer .addr", "5000 MacArthur Blvd");
+				
+		takeScreenshot("screenshot.png");
+		
+		pause(10000);
+		
+	}
+	
+## Now, run the test again
+    % mvn test
