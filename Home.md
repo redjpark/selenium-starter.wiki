@@ -26,6 +26,7 @@ Welcome to the selenium-starter wiki!
 			<artifactId>selenium-java</artifactId>
 			<version>2.45.0</version>
 		</dependency>
+	</dependencies>
 
 
 ## Add the first WebDriver test case to the project
