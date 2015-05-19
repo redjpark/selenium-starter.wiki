@@ -4,12 +4,12 @@ Welcome to the selenium-starter wiki!
 ## Create a new maven project for Eclipse
  (http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/)
 
-% mvn archetype:generate -DgroupId= webdriver-tutorial -DartifactId=webdriver-tutorial -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+    % mvn archetype:generate -DgroupId= webdriver-tutorial -DartifactId=webdriver-tutorial -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
-% mvn eclipse:eclipse
+    % mvn eclipse:eclipse
 
 ## Import into Eclipse
-  Select “File -> Import… -> General->Existing Projects into Workspace”
+> Select “File -> Import… -> General->Existing Projects into Workspace”
 
 ## Add dependencies to pom.xml
 
@@ -17,37 +17,37 @@ Welcome to the selenium-starter wiki!
 
 package trywebdriver;
 
-import junit.framework.Assert;
+	import junit.framework.Assert;
 
-import org.junit.Test;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.firefox.FirefoxDriver;
+	import org.junit.Test;
+	import org.openqa.selenium.WebDriver;
+	import org.openqa.selenium.firefox.FirefoxDriver;
 
-public class WebDriverTest {
-	
-	@Test
-	public void testWebDriver() {
-		WebDriver driver = new FirefoxDriver();
-		driver.get("http://www.mills.edu");
+	public class WebDriverTest {
 		
-		String expected = "Liberal Arts College";
-		String title = driver.getTitle();
-		Assert.assertTrue(title.startsWith(expected));
-				
-		pause(10000);
-		
-	}
-	
-	public void pause(long millis) {
-		try {
-			new Thread().sleep(millis);
-		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
+		@Test
+		public void testWebDriver() {
+			WebDriver driver = new FirefoxDriver();
+			driver.get("http://www.mills.edu");
+			
+			String expected = "Liberal Arts College";
+			String title = driver.getTitle();
+			Assert.assertTrue(title.startsWith(expected));
+					
+			pause(10000);
+			
 		}
-	}
+		
+		public void pause(long millis) {
+			try {
+				new Thread().sleep(millis);
+			} catch (InterruptedException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+		}
 
-}
+	}
 
 
 ## Now run it from your terminal
