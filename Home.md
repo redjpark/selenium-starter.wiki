@@ -13,9 +13,24 @@ Welcome to the selenium-starter wiki!
 
 ## Add dependencies to pom.xml
 
+	<dependencies>
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<version>4.9</version>
+			<scope>test</scope>
+		</dependency>
+
+		<dependency>
+			<groupId>org.seleniumhq.selenium</groupId>
+			<artifactId>selenium-java</artifactId>
+			<version>2.45.0</version>
+		</dependency>
+
+
 ## Add the first WebDriver test case to the project
 
-	package trywebdriver;
+	package tutorial.webdriver;
 	
 	import junit.framework.Assert;
 	
