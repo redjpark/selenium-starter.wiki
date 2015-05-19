@@ -31,6 +31,8 @@ Welcome to the selenium-starter wiki!
 
 ## Add the first WebDriver test case to the project
 
+Add a new test file: tutorial.webdriver.WebDriverTest.java
+
 	package tutorial.webdriver;
 	
 	import junit.framework.Assert;
