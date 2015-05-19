@@ -15,10 +15,10 @@ Welcome to the selenium-starter wiki!
 
 ## Add the first WebDriver test case to the project
 
-package trywebdriver;
-
+	package trywebdriver;
+	
 	import junit.framework.Assert;
-
+	
 	import org.junit.Test;
 	import org.openqa.selenium.WebDriver;
 	import org.openqa.selenium.firefox.FirefoxDriver;
