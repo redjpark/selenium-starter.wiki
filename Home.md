@@ -141,3 +141,80 @@ Add a new test file: tutorial.webdriver.WebDriverTest.java
 	
 ## Now, run the test again
     % mvn test
+
+# Here's the full list of the test case file.
+
+package tutorial.webdriver;
+
+	import java.io.File;
+	import java.io.IOException;
+
+	import junit.framework.Assert;
+
+	import org.apache.commons.io.FileUtils;
+	import org.junit.After;
+	import org.junit.Before;
+	import org.junit.Test;
+	import org.openqa.selenium.By;
+	import org.openqa.selenium.OutputType;
+	import org.openqa.selenium.TakesScreenshot;
+	import org.openqa.selenium.WebDriver;
+	import org.openqa.selenium.WebElement;
+	import org.openqa.selenium.firefox.FirefoxDriver;
+
+	public class WebDriverTest {
+		
+		WebDriver driver;
+		
+		@Before
+		public void setup() {
+			driver = new FirefoxDriver();
+		}
+		
+		@Test
+		public void testWebDriver() {
+			driver.get("http://www.mills.edu");
+			
+			String expected = "Liberal Arts College";
+			String title = driver.getTitle();
+			Assert.assertTrue(title.startsWith(expected));
+			
+			assertTextPresent("div#footer .addr", "5000 MacArthur Blvd");
+					
+			takeScreenshot("screenshot.png");
+			
+			pause(10000);
+			
+		}
+		
+		@After
+		public void cleanup() {
+			if (driver != null) {
+				driver.quit();
+			}
+		}
+		
+		public void pause(long millis) {
+			try {
+				Thread.sleep(millis);
+			} catch (InterruptedException e) {
+				e.printStackTrace();
+			}
+		}
+		
+		public void takeScreenshot(String name) {
+			File screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+			try {
+				FileUtils.copyFile(screenshot, new File(name));
+			} catch (IOException e) {
+				e.printStackTrace();
+			}
+		}
+		
+		public void assertTextPresent(String css, String expectedText) {
+			WebElement we = driver.findElement(By.cssSelector(css));
+			String actualText = we.getText();
+			Assert.assertTrue(actualText.contains(expectedText));
+		}
+
+	}
