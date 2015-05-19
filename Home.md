@@ -69,7 +69,7 @@ Welcome to the selenium-starter wiki!
 	
 		public void pause(long millis) {
 			try {
-				new Thread().sleep(millis);
+				Thread.sleep(millis);
 			} catch (InterruptedException e) {
 				// TODO Auto-generated catch block
 				e.printStackTrace();
