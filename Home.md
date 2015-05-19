@@ -1,13 +1,15 @@
 Welcome to the selenium-starter wiki!
 # Java Project accessing Mills site
 
-## Create a new maven project with Eclipse
+## Create a new maven project for Eclipse
  (http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/)
 
-$ mvn archetype:generate -DgroupId= webdriver-tutorial -DartifactId=webdriver-tutorial 
-	-DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+% mvn archetype:generate -DgroupId= webdriver-tutorial -DartifactId=webdriver-tutorial -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
 % mvn eclipse:eclipse
+
+## Import into Eclipse
+  Select “File -> Import… -> General->Existing Projects into Workspace”
 
 ## Add dependencies to pom.xml
 
