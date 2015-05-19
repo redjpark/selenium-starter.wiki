@@ -2,7 +2,13 @@ Welcome to the selenium-starter wiki!
 # Java Project accessing Mills site
 
 ## Create a new maven project with Eclipse
-http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/
+ (http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/)
+
+$ mvn archetype:generate -DgroupId= webdriver-tutorial -DartifactId=webdriver-tutorial 
+	-DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+
+% mvn eclipse:eclipse
+
 ## Add dependencies to pom.xml
 
 ## Add the first WebDriver test case to the project
