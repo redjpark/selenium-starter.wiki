@@ -41,9 +41,15 @@ Welcome to the selenium-starter wiki!
 
 	public class WebDriverTest {
 		
+	WebDriver driver;
+	
+		@Before
+		public void setup() {
+			driver = new FirefoxDriver();
+		}
+
 		@Test
 		public void testWebDriver() {
-			WebDriver driver = new FirefoxDriver();
 			driver.get("http://www.mills.edu");
 			
 			String expected = "Liberal Arts College";
@@ -54,6 +60,13 @@ Welcome to the selenium-starter wiki!
 			
 		}
 		
+		@After
+		public void cleanup() {
+			if (driver != null) {
+				driver.quit();
+			}
+		}
+	
 		public void pause(long millis) {
 			try {
 				new Thread().sleep(millis);
