@@ -81,4 +81,4 @@ Welcome to the selenium-starter wiki!
 
 ## Now run it from your terminal
 
-% mvn test 
+    % mvn test 
