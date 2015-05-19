@@ -84,3 +84,30 @@ Add a new test file: tutorial.webdriver.WebDriverTest.java
 ## Now run it from your terminal
 
     % mvn test 
+
+# Add ability to take screenshot and save it to current directory
+
+## Add the following code at the bottom of the `tutorial.webdriver.WebDriverTest.java`
+
+	public void takeScreenshot(String name) {
+		File screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.FILE);
+		try {
+			FileUtils.copyFile(screenshot, new File(name));
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+	}
+
+## Insert the following line before `pause(10000);`
+
+		takeScreenshot("screenshot.png");
+		
+		pause(10000);
+		
+	}
+
+## Now run the test again, and open the screenshot that you have taken:
+
+    % mvn test
+    % open screenshot.png
+
