@@ -229,3 +229,10 @@ package tutorial.webdriver;
 		}
 
 	}
+
+
+***
+
+# Primer for CSS and XPath locator
+
+* https://saucelabs.com/resources/selenium/css-selectors
