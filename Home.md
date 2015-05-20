@@ -3,6 +3,9 @@ Welcome to the selenium-starter wiki!
 
 ## Create a new maven project for Eclipse
 
+### From Eclipse:
+ HEREHEREHERE
+
 ### From Command line:
  (http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/)
 
@@ -12,9 +15,6 @@ Welcome to the selenium-starter wiki!
 
 ## Import into Eclipse
 > Select “File -> Import… -> General->Existing Projects into Workspace”
-
-### From Eclipse:
- HEREHEREHERE
 
 ## Add dependencies to pom.xml
 
@@ -48,7 +48,7 @@ Add a new test file: tutorial.webdriver.WebDriverTest.java
 
 	public class WebDriverTest {
 		
-	WebDriver driver;
+		WebDriver driver;
 	
 		@Before
 		public void setup() {
