@@ -9,8 +9,8 @@ Welcome to the selenium-starter wiki!
 2. Check 'Create a simple project' and 'Use default Workspace Location'
 3. Put 'webdriver.tutorial' in both Artifact: Group Id and Artifact Id.
 4. Finish.
-5. Add dependencies to pom.xml by double clicking pom.xml and selecting pom.xml tab.
-6. Add WebDriverTest.java to src/test/java.
+5. Add dependencies (from the section below) to pom.xml by double clicking pom.xml and selecting pom.xml tab.
+6. Add WebDriverTest.java (from the section below) to src/test/java.
 7. Import Before and After.
 8. Save.
 9. Run as JUnit test.
