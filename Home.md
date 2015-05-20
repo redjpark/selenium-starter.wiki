@@ -21,6 +21,9 @@ Welcome to the selenium-starter wiki!
 
     % mvn archetype:generate -DgroupId=webdriver.tutorial -DartifactId=webdriver.tutorial -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
+    ## delete the test file under src/test/java
+    ## delete junit dependency section from pom.xml
+
     % mvn eclipse:eclipse
 
     # Importing into Eclipse as a project
