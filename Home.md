@@ -241,6 +241,28 @@ package tutorial.webdriver;
 
 ## How to assert that a link is present on the page displayed
 
+### Find the link with the full text of the link
+
+    WebElement link = driver.findElment(By.linkText("full text of the link");
+    Assert.assertNotNull(link);
+
+### Find the link with the partial text of the link
+
+    WebElement link = driver.findElment(By.partialLinkText("full text of the link");
+    Assert.assertNotNull(link);
+
+## How to assert that an element is present from it's **classname**
+
+## How to assert that an element is present from it's **tagname**
+
+## How to assert that an element is present from it's **id**
+
+## How to assert that an element is present from it's **name**
+ 
+## How to assert that an element is present from it's **cssSelector**
+ 
+## How to assert that an element is present from it's **XPath**
+ 
 ## How to assert that a button is present on the page displayed
 
 ## How to assert that a text field is present on the page pisplayed
