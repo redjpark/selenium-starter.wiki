@@ -236,3 +236,14 @@ package tutorial.webdriver;
 # Primer for CSS and XPath locator
 
 * https://saucelabs.com/resources/selenium/css-selectors
+
+# More examples of assertions/validations on the page content
+
+## How to assert that a link is present on the page displayed
+
+## How to assert that a button is present on the page displayed
+
+## How to assert that a text field is present on the page pisplayed
+
+## How to assert that a text is present on the page displayed
+
