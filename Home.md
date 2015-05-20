@@ -90,6 +90,9 @@ Add a new test file: tutorial.webdriver.WebDriverTest.java
 
     % mvn test 
 
+
+***
+
 # Add ability to take screenshot and save it to current directory
 
 ## Add the following code at the bottom of the `tutorial.webdriver.WebDriverTest.java`
@@ -115,6 +118,9 @@ Add a new test file: tutorial.webdriver.WebDriverTest.java
 
     % mvn test
     % open screenshot.png
+
+
+***
 
 # Finally, Add a code to assert that a text is present located through a CSS selector.
 
