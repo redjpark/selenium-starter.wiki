@@ -1,7 +1,7 @@
 Welcome to the selenium-starter wiki!
 # Java Project accessing Mills site
 
-## Create a new maven project for Eclipse
+## Creating a new maven project for Eclipse
 
 ### From Eclipse:
  HEREHEREHERE
@@ -13,8 +13,8 @@ Welcome to the selenium-starter wiki!
 
     % mvn eclipse:eclipse
 
-## Import into Eclipse
-> Select “File -> Import… -> General->Existing Projects into Workspace”
+    # Importing into Eclipse as a project
+    # Select “File -> Import… -> General->Existing Projects into Workspace”
 
 ## Add dependencies to pom.xml
 
