@@ -4,7 +4,17 @@ Welcome to the selenium-starter wiki!
 ## Creating a new maven project for Eclipse
 
 ### From Eclipse:
- HEREHEREHERE
+
+1. Create new Maven project: new > Maven > Maven Project
+2. Check 'Create a simple project' and 'Use default Workspace Location'
+3. Put 'webdriver.tutorial' in both Artifact: Group Id and Artifact Id.
+4. Finish.
+5. Add dependencies to pom.xml by double clicking pom.xml and selecting pom.xml tab.
+6. Add WebDriverTest.java to src/test/java.
+7. Import Before and After.
+8. Save.
+9. Run as JUnit test.
+
 
 ### From Command line:
  (http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/)
