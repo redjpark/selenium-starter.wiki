@@ -237,7 +237,7 @@ package tutorial.webdriver;
 
 * https://saucelabs.com/resources/selenium/css-selectors
 
-# More examples of assertions/validations on the page content
+# Doing assertions/validations on the page content
 
 ## How to assert that a link is present on the page displayed
 
@@ -247,3 +247,29 @@ package tutorial.webdriver;
 
 ## How to assert that a text is present on the page displayed
 
+# Clicking on a link
+
+# Entering text into a text field
+
+# Clicking on a button
+
+
+***
+
+# Exercise using http://www.mills.edu/admission/graduate/request_info.php
+
+    driver.get("http://www.mills.edu/admission/graduate/request_info.php");
+
+Then do the following:
+## Selecting from a drop down list
+
+### Select Month, Day, and enter Year
+
+### Select Term of Entry
+
+## Select from the option list displayed
+(How I learned about Mills College:)
+
+## Clicking on 'Reset' button
+
+# 
