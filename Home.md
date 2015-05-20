@@ -4,7 +4,7 @@ Welcome to the selenium-starter wiki!
 ## Create a new maven project for Eclipse
  (http://www.mkyong.com/maven/how-to-create-a-java-project-with-maven/)
 
-    % mvn archetype:generate -DgroupId= webdriver-tutorial -DartifactId=webdriver-tutorial -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
+    % mvn archetype:generate -DgroupId=webdriver-tutorial -DartifactId=webdriver-tutorial -DarchetypeArtifactId=maven-archetype-quickstart -DinteractiveMode=false
 
     % mvn eclipse:eclipse
 
