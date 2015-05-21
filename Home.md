@@ -256,33 +256,73 @@ package tutorial.webdriver;
 
 ### Find the link with the full text of the link
 
-    WebElement link = driver.findElment(By.linkText("full text of the link");
+    WebElement link = driver.findElement(By.linkText("full text of the link"));
     Assert.assertNotNull(link);
 
 ### Find the link with the partial text of the link
 
-    WebElement link = driver.findElment(By.partialLinkText("full text of the link");
+    WebElement link = driver.findElement(By.partialLinkText("full text of the link"));
     Assert.assertNotNull(link);
 
 ## How to assert that an element is present from it's **classname**
 
+    WebElement className = driver.findElement(By.cssSelector(a));
+    String actualText = className.getText();
+    Assert.assertNotNull(actualText);
+
 ## How to assert that an element is present from it's **tagname**
+
+    WebElement tagName = driver.findElement(By.tagName(a));
+    String actualText = tagName.getText();
+    Assert.assertNotNull(actualText);
 
 ## How to assert that an element is present from it's **id**
 
+    WebElement id = driver.findElement(By.id(a));
+    String actualText = id.getText();
+    Assert.assertNotNull(actualText);
+
 ## How to assert that an element is present from it's **name**
  
+    WebElement name = driver.findElement(By.name(a));
+    String actualText = name.getText();
+    Assert.assertNotNull(actualText);
+
 ## How to assert that an element is present from it's **cssSelector**
+
+    WebElement selector = driver.findElement(By.cssSelector(a));
+    String actualText = selector.getText();
+    Assert.assertNotNull(actualText);
  
 ## How to assert that an element is present from it's **XPath**
- 
+
+    WebElement xpth = driver.findElement(By.xpath(a));
+    String actualText = xpth.getText();
+    Assert.assertNotNull(actualText);
+
 ## How to assert that a button is present on the page displayed
 
 ## How to assert that a text field is present on the page pisplayed
 
+    WebElement tf = driver.findElement(By.name(a));
+    Assert.assertNotNull(tf);
+
 ## How to assert that a text is present on the page displayed
 
+    WebElement txt = driver.findElement(By.cssSelector(a));
+    String actualText = txt.getText();
+    Assert.assertNotNull(actualText);
+
 # Clicking on a link
+
+    public void clickLinkPresent(String a) {
+    	WebElement link = driver.findElement(By.linkText(a));
+    	link.click();
+    }
+    
+    public void assertTitle(String a, String b) {
+    	Assert.assertTrue(a.contains(b));
+    }
 
 # Entering text into a text field
 
