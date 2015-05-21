@@ -347,4 +347,17 @@ Then do the following:
 
 ## Clicking on 'Reset' button
 
-# 
+
+***
+
+# Handling iframes
+
+## How to switch to a new iframe to access WebElements on the page
+
+## How to get back to the main page from an iframe
+
+# Handling Timeouts
+
+## How to use Implicit Waits to tell WebDriver to wait for certain duration until every target WebElemnt is displayed on the page
+
+## How to use Explicit Waits to tell WebDriver to wait for a specify WebElement for a specified duration
