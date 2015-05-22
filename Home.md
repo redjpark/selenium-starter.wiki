@@ -340,21 +340,71 @@ Then do the following:
 
 ### Select Month, Day, and enter Year
 
+public void assertMonth(String m) {
+    	Select drop = new Select(driver.findElement(By.name("addr1_from_mm_in")));
+    	drop.selectByValue(m);
+    	WebElement assMonth = driver.findElement(By.name("addr1_from_mm_in"));
+    	String str = assMonth.getAttribute("value");
+    	//System.out.println(str);
+    	Assert.assertTrue(str.equals(m));	
+    }
+    
+    public void assertDay(String d) {
+    	Select drop = new Select(driver.findElement(By.name("addr1_from_dd_in")));
+    	drop.selectByValue(d);
+    	WebElement assDay = driver.findElement(By.name("addr1_from_dd_in"));
+    	String str = assDay.getAttribute("value");
+    	//System.out.println(str);
+    	Assert.assertTrue(str.equals(d));
+    }
+    
+    public void assertYear(String yr) {
+    	WebElement yearTextBox = driver.findElement(By.name("addr1_from_yyyy_in"));
+    	yearTextBox.clear();
+    	yearTextBox.sendKeys(yr);
+    	String str = yearTextBox.getAttribute("value");
+    	Assert.assertTrue(str.equals(yr));
+    	//System.out.println(str);
+    }
+
 ### Select Term of Entry
+
+   public void assertTermOfEntry(String toe) {
+    	Select entry = new Select(driver.findElement(By.name("term_code_in")));
+    	entry.selectByValue(toe);
+    	WebElement assTOE = driver.findElement(By.name("term_code_in"));
+    	String str = assTOE.getAttribute("value");
+    	Assert.assertTrue(str.equals(toe));
+    	//System.out.println(str);
+    }
 
 ## Select from the option list displayed
 (How I learned about Mills College:)
 
+   public void assertOptionListDisplayed(String opStr) {
+    	Select option = new Select(driver.findElement(By.name("lend_code_in")));
+    	option.selectByValue(opStr);
+    	WebElement assOLD = driver.findElement(By.name("lend_code_in"));
+    }
+
 ## Clicking on 'Reset' button
 
+   public void clickReset() {
+    	WebElement reset = driver.findElement(By.xpath("//td[@class='dddefault']/input[@type='reset']"));
+    	reset.click();
+    }
 
 ***
 
 # Handling iframes
 
 ## How to switch to a new iframe to access WebElements on the page
+   driver.switchTo().defaultContent();//To get to outermost iframe
+   driver.switchTo().frame(0);//To enter into one iframe
+   driver.switchTo().frame("id_of_frame");//to get to specific iframe
 
 ## How to get back to the main page from an iframe
+   driver.switchTo().defaultContent();//To get to outermost iframe
 
 # Handling Timeouts
 
