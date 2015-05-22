@@ -491,6 +491,7 @@ Code:
     		driver.navigate().refresh();
     	assertTitle(title);
     }
+
     public void assertTitle(String title) {
     	String pageTitle = driver.getTitle();
     	Assert.assertTrue(pageTitle.equals(title));
