@@ -413,5 +413,9 @@ Then do the following:
 ## How to use Explicit Waits to tell WebDriver to wait for a specify WebElement for a specified duration
 
 # Advanced Exercises
-use using http://www.mills.edu/admission/graduate/request_info.php
-## 
+use http://www.mills.edu/admission/graduate/request_info.php for this section.
+
+## List all the link text to console
+
+## Clicking on 'Reset' via getAttribute() method.
+You can do this by finding the List<WebElement> with By.tagName("input"), and then go through the value of "type" using getAttribute() to locate the 'Reset' button, and click on it.
