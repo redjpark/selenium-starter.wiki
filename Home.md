@@ -492,4 +492,28 @@ We are going to fill-in the following entries:
 * Last Name
 * Address Line 1
 * City
-*  State or Province
+* State or Province
+* ZIP or Postal Code
+* Term of Entry
+* Program
+* How I learned about Mills College
+
+## create a class for the PageObject for `RequestInfoPage.java`
+Add a new java class for `RequestInfoPage.java` and associate each one of the above entries with Java Annotation @FindBy.
+Then add java methods for interacting with each one of the entries above.
+
+    public class RequestInfoPage {
+        @FindBy(name="first_name_in")
+        WebElement firstName;
+
+        @FindBy(name="last_name_in")
+        WebElement lastName;
+
+        .... others like this
+
+        public void enterFistName(String firstName) {
+            firstName.sendKeys(firstName);
+        }
+
+        ....
+    }
