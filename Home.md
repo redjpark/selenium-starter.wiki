@@ -484,3 +484,5 @@ Code:
 
 ## Handling Cookies
 Print out all values of browser cookies with `driver.manage().getCookies()`
+
+# Using PageObject pattern for Web UI automation
