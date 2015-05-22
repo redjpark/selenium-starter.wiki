@@ -482,6 +482,20 @@ Code:
 7. validate that you are on 'REQUEST INFO TODAY' page
 8. use `driver.navigate().refresh()` and validate that you are on the same page
 
+    public void assertNavigation(String dir, String title) {
+    	if (dir.equals("back")) {
+    		driver.navigate().back();
+    	} else if (dir.equals("forward")){
+    		driver.navigate().forward();
+    	} else //otherwise refresh {
+    		driver.navigate().refresh();
+    	assertTitle(title);
+    }
+    public void assertTitle(String title) {
+    	String pageTitle = driver.getTitle();
+    	Assert.assertTrue(pageTitle.equals(title));
+    }
+
 ## Handling Cookies
 Print out all values of browser cookies with `driver.manage().getCookies()`
 
