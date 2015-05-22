@@ -410,7 +410,11 @@ Then do the following:
 
 ## How to use Implicit Waits to tell WebDriver to wait for certain duration until every target WebElemnt is displayed on the page
 
+    driver.manage().timeouts().implicitlyWait(10, TimeUnit.SECONDS);
+
 ## How to use Explicit Waits to tell WebDriver to wait for a specify WebElement for a specified duration
+
+    WebElement element = wait.until(ExpectedConditions.elementToBeClickable(By.id("someid")));
 
 # Advanced Features
 use http://www.mills.edu/admission/graduate/request_info.php for this section.
