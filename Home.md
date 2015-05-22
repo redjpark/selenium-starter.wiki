@@ -419,3 +419,9 @@ use http://www.mills.edu/admission/graduate/request_info.php for this section.
 
 ## Clicking on 'Reset' via getAttribute() method.
 You can do this by finding the List\<WebElement> with By.tagName("input"), and then go through the value of "type" using getAttribute() to locate the 'Reset' button, and click on it.
+
+## Using isSelected() on each of the option values attached to "How I learned about Mills College:"
+Locate the selection box for "How I learned about Mills College:", and for each items in the list, check if it is selected or not
+
+## Selecting multiple items of "How I learned about Mills College:" section with Actions
+Locate the selection box for "How I learned about Mills College:", and select items 1,3, and 5 using `Actions`
