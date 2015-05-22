@@ -412,7 +412,7 @@ Then do the following:
 
 ## How to use Explicit Waits to tell WebDriver to wait for a specify WebElement for a specified duration
 
-# Advanced Exercises
+# Advanced Features
 use http://www.mills.edu/admission/graduate/request_info.php for this section.
 
 ## List all the link text to console
