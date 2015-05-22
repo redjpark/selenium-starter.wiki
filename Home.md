@@ -411,3 +411,7 @@ Then do the following:
 ## How to use Implicit Waits to tell WebDriver to wait for certain duration until every target WebElemnt is displayed on the page
 
 ## How to use Explicit Waits to tell WebDriver to wait for a specify WebElement for a specified duration
+
+# Advanced Exercises
+use using http://www.mills.edu/admission/graduate/request_info.php
+## 
