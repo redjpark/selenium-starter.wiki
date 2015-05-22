@@ -423,9 +423,24 @@ use http://www.mills.edu/admission/graduate/request_info.php for this section.
 
 ## Clicking on 'Reset' via getAttribute() method.
 You can do this by finding the List\<WebElement> with By.tagName("input"), and then go through the value of "type" using getAttribute() to locate the 'Reset' button, and click on it.
+    
+    NOT SURE
 
 ## Using isSelected() on each of the option values attached to "How I learned about Mills College:"
 Locate the selection box for "How I learned about Mills College:", and for each items in the list, check if it is selected or not
+
+    public void listOptionsSelected() {
+    	Select op = new Select(driver.findElement(By.name("lend_code_in")));
+    	List<WebElement> options = op.getOptions();
+    	for (WebElement option : options) {
+    		String str = option.getText();
+    		if (option.isSelected()) {
+    			System.out.println(str + " is selected.");
+    		} else {
+    			System.out.println(str);
+    		}
+    	}
+    }
 
 ## Selecting multiple items of "How I learned about Mills College:" section with Actions
 Locate the selection box for "How I learned about Mills College:", and select items at first, third, and fourth position using `Actions`
@@ -439,6 +454,22 @@ You have to hit `Control` key and hold it while selecting the first, third, and 
         .keyUp(Keys.CONTROL)
         .build()
         .perform();
+Code:
+    public void multipleSelections(int first, int third, int fourth) {
+    	Select op = new Select(driver.findElement(By.name("lend_code_in")));
+    	List<WebElement> options = op.getOptions();
+    	op.deselectAll();
+    	Actions action = new Actions(driver);
+    	action.keyDown(Keys.CONTROL)
+    		.click(options.get(first))
+    		.click(options.get(third))
+    		.click(options.get(fourth))
+    		.keyUp(Keys.CONTROL)
+    		.build()
+    		.perform();
+    	System.out.println("\nNEWLIST\n");
+    	listOptionsSelected();
+    }
 
 ## Using WebDriver.Navigate to handle browser actions Back/Forward/Refresh
 1. Visit the site: http://www.mills.edu
