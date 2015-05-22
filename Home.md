@@ -449,3 +449,6 @@ You have to hit `Control` key and hold it while selecting the first, third, and 
 6. use `driver.navigate().forward()` to get back to the 'REQUEST INFO TODAY' page
 7. validate that you are on 'REQUEST INFO TODAY' page
 8. use `driver.navigate().refresh()` and validate that you are on the same page
+
+## Handling Cookies
+Print out all values of browser cookies with `driver.manage().getCookies()`
