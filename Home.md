@@ -486,3 +486,10 @@ Code:
 Print out all values of browser cookies with `driver.manage().getCookies()`
 
 # Using PageObject pattern for Web UI automation
+Getting back to http://www.mills.edu/admission/graduate/request_info.php to reimplement page interactions using PageObject pattern.
+We are going to fill-in the following entries:
+* First Name
+* Last Name
+* Address Line 1
+* City
+*  State or Province
