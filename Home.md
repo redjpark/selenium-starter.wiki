@@ -424,4 +424,14 @@ You can do this by finding the List\<WebElement> with By.tagName("input"), and t
 Locate the selection box for "How I learned about Mills College:", and for each items in the list, check if it is selected or not
 
 ## Selecting multiple items of "How I learned about Mills College:" section with Actions
-Locate the selection box for "How I learned about Mills College:", and select items 1,3, and 5 using `Actions`
+Locate the selection box for "How I learned about Mills College:", and select items at first, third, and fourth position using `Actions`
+You have to hit `Control` key and hold it while selecting the first, third, and the fourth items to make the multiple selections.
+
+    Actions action = new Actions(driver);
+    action.keyDown(Keys.CONTROL)
+        .click(first)
+        .click(third)
+        .click(fourth)
+        .keyUp(Keys.CONTROL)
+        .build()
+        .perform();
