@@ -455,6 +455,7 @@ You have to hit `Control` key and hold it while selecting the first, third, and 
         .build()
         .perform();
 Code:
+
     public void multipleSelections(int first, int third, int fourth) {
     	Select op = new Select(driver.findElement(By.name("lend_code_in")));
     	List<WebElement> options = op.getOptions();
