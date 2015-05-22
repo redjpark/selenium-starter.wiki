@@ -340,7 +340,7 @@ Then do the following:
 
 ### Select Month, Day, and enter Year
 
-public void assertMonth(String m) {
+    public void assertMonth(String m) {
     	Select drop = new Select(driver.findElement(By.name("addr1_from_mm_in")));
     	drop.selectByValue(m);
     	WebElement assMonth = driver.findElement(By.name("addr1_from_mm_in"));
@@ -369,7 +369,7 @@ public void assertMonth(String m) {
 
 ### Select Term of Entry
 
-   public void assertTermOfEntry(String toe) {
+    public void assertTermOfEntry(String toe) {
     	Select entry = new Select(driver.findElement(By.name("term_code_in")));
     	entry.selectByValue(toe);
     	WebElement assTOE = driver.findElement(By.name("term_code_in"));
@@ -381,7 +381,7 @@ public void assertMonth(String m) {
 ## Select from the option list displayed
 (How I learned about Mills College:)
 
-   public void assertOptionListDisplayed(String opStr) {
+    public void assertOptionListDisplayed(String opStr) {
     	Select option = new Select(driver.findElement(By.name("lend_code_in")));
     	option.selectByValue(opStr);
     	WebElement assOLD = driver.findElement(By.name("lend_code_in"));
@@ -389,7 +389,7 @@ public void assertMonth(String m) {
 
 ## Clicking on 'Reset' button
 
-   public void clickReset() {
+    public void clickReset() {
     	WebElement reset = driver.findElement(By.xpath("//td[@class='dddefault']/input[@type='reset']"));
     	reset.click();
     }
@@ -399,12 +399,12 @@ public void assertMonth(String m) {
 # Handling iframes
 
 ## How to switch to a new iframe to access WebElements on the page
-   driver.switchTo().defaultContent();//To get to outermost iframe
-   driver.switchTo().frame(0);//To enter into one iframe
-   driver.switchTo().frame("id_of_frame");//to get to specific iframe
+    driver.switchTo().defaultContent();//To get to outermost iframe
+    driver.switchTo().frame(0);//To enter into one iframe
+    driver.switchTo().frame("id_of_frame");//to get to specific iframe
 
 ## How to get back to the main page from an iframe
-   driver.switchTo().defaultContent();//To get to outermost iframe
+    driver.switchTo().defaultContent();//To get to outermost iframe
 
 # Handling Timeouts
 
