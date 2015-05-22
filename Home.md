@@ -439,3 +439,13 @@ You have to hit `Control` key and hold it while selecting the first, third, and 
         .keyUp(Keys.CONTROL)
         .build()
         .perform();
+
+## Using WebDriver.Navigate to handle browser actions Back/Forward/Refresh
+1. Visit the site: http://www.mills.edu
+2. Click on 'Graduate Programs'
+3. Click on 'REQUEST INFO TODAY'
+4. use `driver.navigate().back()` to go back to the previous page
+5. validate the you are on the previous page ('Graduate Programs' page)
+6. use `driver.navigate().forward()` to get back to the 'REQUEST INFO TODAY' page
+7. validate that you are on 'REQUEST INFO TODAY' page
+8. use `driver.navigate().refresh()` and validate that you are on the same page
