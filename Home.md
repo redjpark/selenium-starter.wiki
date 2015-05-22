@@ -501,7 +501,13 @@ Code:
 
 ## Handling Cookies
 Print out all values of browser cookies with `driver.manage().getCookies()`
-
+    
+    public void getCookies() {
+    	Set<Cookie> cookies = driver.manage().getCookies();
+    	for (Cookie cookie : cookies) {
+    		System.out.println(cookie);
+    	}
+    }
 # Using PageObject pattern for Web UI automation
 Getting back to http://www.mills.edu/admission/graduate/request_info.php to reimplement page interactions using PageObject pattern.
 We are going to fill-in the following entries:
