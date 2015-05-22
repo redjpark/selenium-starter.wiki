@@ -482,6 +482,8 @@ Code:
 7. validate that you are on 'REQUEST INFO TODAY' page
 8. use `driver.navigate().refresh()` and validate that you are on the same page
 
+Code:
+
     public void assertNavigation(String dir, String title) {
     	if (dir.equals("back")) {
     		driver.navigate().back();
