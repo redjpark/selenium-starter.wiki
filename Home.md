@@ -418,4 +418,4 @@ use http://www.mills.edu/admission/graduate/request_info.php for this section.
 ## List all the link text to console
 
 ## Clicking on 'Reset' via getAttribute() method.
-You can do this by finding the List<WebElement> with By.tagName("input"), and then go through the value of "type" using getAttribute() to locate the 'Reset' button, and click on it.
+You can do this by finding the List\<WebElement> with By.tagName("input"), and then go through the value of "type" using getAttribute() to locate the 'Reset' button, and click on it.
