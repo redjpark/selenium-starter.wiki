@@ -526,6 +526,14 @@ Add a new java class for `RequestInfoPage.java` and associate each one of the ab
 Then add java methods for interacting with each one of the entries above.
 
     public class RequestInfoPage {
+
+        private WebDriver driver;
+
+        public RequestInfoPage(WebDriver driver) {
+            this.driver = driver;
+            PageFactory.initElements(driver, this);
+        }
+
         @FindBy(name="first_name_in")
         WebElement firstName;
 
@@ -534,9 +542,36 @@ Then add java methods for interacting with each one of the entries above.
 
         .... others like this
 
-        public void enterFistName(String firstName) {
+        public void enterFirstName(String firstName) {
             firstName.sendKeys(firstName);
         }
 
         ....
+    }
+
+From the test code: `TestRequestInfoPage.java`
+
+    public class TestRequestInfoPage {
+
+        private WebDriver driver;
+        private RequestInfoPage page;
+
+        @Before
+        public void before() {
+            driver = new FirefoxDriver();
+            page = new RequestInfoPage(driver);
+
+            driver.get(...your url...);
+        }
+
+        @Test
+        public void testSubmitData() {
+            page.enterFirstName("firstname");
+            page.enterLastName("lastname");
+            page.selectState("CA");
+            ...
+            page.selectProgram("Computer Science");
+            ....
+            page.clickReset();
+        }
     }
