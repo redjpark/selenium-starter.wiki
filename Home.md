@@ -585,11 +585,35 @@ Here, 2 abstract methods are available to help do this.
 
 Refactoring `RequestInfoPage` to use `LoadableComponent`:
 
-    public class RequestInfoPage extends LoadableComponent\<RequestInfoPage> {
+    import static org.junit.Assert.assertThat;
+    import static org.junit.matchers.JUnitMatchers.containsString;
+
+    public class RequestInfoPage extends LoadableComponent<RequestInfoPage> {
+
         private WebDriver driver;
+
         public RequestInfoPage(WebDriver driver) {
             this.driver = driver;
             PageFactory.initElements(driver, this);
         }
+
+        ....
+
+	@Override
+	protected void isLoaded() throws Error {
+	    assertThat(driver.getTitle(), containsString(partialTitle));
+
+	    System.out.println("done loading: " + this.getClass().getName());
+	}
+
+	@Override
+	protected void load() {
+            System.out.println("loading " + this.getClass().getName() + " ...");
+
+            driver.get("http://www.mills.edu/admission/graduate/request_info.php");
+	}
+
+        ....
+    }
 
       
