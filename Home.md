@@ -599,21 +599,40 @@ Refactoring `RequestInfoPage` to use `LoadableComponent`:
 
         ....
 
-	@Override
-	protected void isLoaded() throws Error {
-	    assertThat(driver.getTitle(), containsString(partialTitle));
+        @Override
+        protected void isLoaded() throws Error {
+            assertThat(driver.getTitle(), containsString(partialTitle));
 
-	    System.out.println("done loading: " + this.getClass().getName());
-	}
+            System.out.println("done loading: " + this.getClass().getName());
+        }
 
-	@Override
-	protected void load() {
+        @Override
+        protected void load() {
             System.out.println("loading " + this.getClass().getName() + " ...");
 
             driver.get("http://www.mills.edu/admission/graduate/request_info.php");
-	}
+        }
 
         ....
     }
+
+Refactoring the test code: `TestRequestInfoPage.java`
+
+    public class TestRequestInfoPage {
+
+        private WebDriver driver;
+        private RequestInfoPage page;
+
+        @Before
+        public void before() {
+            driver = new FirefoxDriver();
+            page = new RequestInfoPage(driver);
+            page.get();  // load the page this way
+        }
+
+        ...
+
+    }
+
 
       
