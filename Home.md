@@ -575,3 +575,21 @@ From the test code: `TestRequestInfoPage.java`
             page.clickReset();
         }
     }
+
+# Using `LoadableComponent` to ensure successful page loading and help stabilize test execution.
+`LoadableCompnent` can help stabilize the test automation by ensuring successful page loading. 
+Here, 2 abstract methods are available to help do this. 
+
+* `protected void load()`: invoked when the page is created, it is here that you include `driver.get(URL)`.
+* `protected void isLoaded()`: invoked when page loading is completed. Here, you can add assertions on the page.
+
+Refactoring `RequestInfoPage` to use `LoadableComponent`:
+
+    public class RequestInfoPage extends LoadableComponent\<RequestInfoPage> {
+        private WebDriver driver;
+        public RequestInfoPage(WebDriver driver) {
+            this.driver = driver;
+            PageFactory.initElements(driver, this);
+        }
+
+      
